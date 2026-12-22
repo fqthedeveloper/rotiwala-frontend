@@ -140,7 +140,7 @@
 
 .form-control:focus {
   outline: none;
-  border-color: #f59e0b;
+  border-color: #D49B00;
   box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.1);
 }
 
@@ -213,7 +213,7 @@ label {
 
 .btn-primary,
 .btn-primary-custom {
-  background: #f59e0b;
+  background: #D49B00;
   color: white;
 }
 
@@ -232,7 +232,7 @@ label {
 }
 
 .btn-warning {
-  background: #f59e0b;
+  background: #D49B00;
   color: white;
 }
 

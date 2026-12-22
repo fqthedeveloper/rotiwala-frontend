@@ -2,7 +2,7 @@
   --rw-color-maroon: #71152a;
   --rw-color-maroon-dark: #4d0a19;
   --rw-color-amber: #d97706;
-  --rw-color-gold: #f59e0b;
+  --rw-color-gold: #D49B00;
   --rw-color-gold-light: #fde68a;
   --rw-color-ink: #261108;
   --rw-color-sub: #785340;
@@ -433,7 +433,7 @@
   position: relative;
   height: 100%;
   border-radius: 999px;
-  background: linear-gradient(90deg, #991b1b 0%, #b91c1c 25%, #d97706 65%, #f59e0b 100%);
+  background: linear-gradient(90deg, #991b1b 0%, #b91c1c 25%, #d97706 65%, #D49B00 100%);
   box-shadow: 0 0 12px rgba(245, 158, 11, 0.6);
   will-change: width;
 }

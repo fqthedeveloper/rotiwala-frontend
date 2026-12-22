@@ -1,26 +1,26 @@
 /* ===================================================
-   ROTI WALA — MENU PAGE
+   ROTI WALA Ã¢â‚¬â€ MENU PAGE
    Luxury Premium Customer Theme
    =================================================== */
 
 :root {
-  --m-primary: #6d1322;
-  --m-primary-dark: #430a15;
-  --m-primary-light: #faf3e6;
-  --m-accent: #d4a437;
-  --m-bg: #faf3e6;
-  --m-text: #2b1a12;
-  --m-muted: #8a766b;
-  --m-card: #fffaf1;
-  --m-border: rgba(109, 19, 34, 0.12);
-  --m-shadow-sm: 0 6px 20px rgba(43, 26, 18, 0.08);
-  --m-shadow-md: 0 12px 32px rgba(43, 26, 18, 0.12);
-  --m-shadow-lg: 0 22px 60px rgba(43, 26, 18, 0.18);
+  --m-primary: #6B1D2A;
+  --m-primary-dark: #4E121D;
+  --m-primary-light: #F7F3F2;
+  --m-accent: #D49B00;
+  --m-bg: #F7F3F2;
+  --m-text: #221A1B;
+  --m-muted: #6E5F61;
+  --m-card: #FFFFFF;
+  --m-border: rgba(107, 29, 42, 0.12);
+  --m-shadow-sm: 0 6px 20px rgba(34, 26, 27, 0.08);
+  --m-shadow-md: 0 12px 32px rgba(34, 26, 27, 0.12);
+  --m-shadow-lg: 0 22px 60px rgba(34, 26, 27, 0.18);
   --m-radius-sm: 14px;
   --m-radius-md: 22px;
   --m-radius-lg: 32px;
-  --m-grad: linear-gradient(135deg, #430a15 0%, #6d1322 45%, #d4a437 100%);
-  --m-grad-hero: linear-gradient(135deg, #430a15 0%, #6d1322 48%, #d4a437 100%);
+  --m-grad: linear-gradient(135deg, #4E121D 0%, #6B1D2A 45%, #D49B00 100%);
+  --m-grad-hero: linear-gradient(135deg, #4E121D 0%, #6B1D2A 48%, #D49B00 100%);
   --m-ease: cubic-bezier(0.4, 0, 0.2, 1);
 }
 
@@ -113,7 +113,7 @@
   line-height: 1.1;
 }
 .menu-grad-text {
-  background: linear-gradient(90deg, #f0dc9f, #fffaf1);
+  background: linear-gradient(90deg, #f0dc9f, #FFFFFF);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -670,7 +670,7 @@
   border-radius: 50px;
   font-weight: 700;
   cursor: pointer;
-  box-shadow: 0 10px 22px rgba(109, 19, 34, 0.28);
+  box-shadow: 0 10px 22px rgba(107, 29, 42, 0.28);
   transition: transform 0.25s var(--m-ease);
 }
 .empty-reset:hover { transform: translateY(-3px); }
@@ -840,7 +840,7 @@
   background: #ffffff;
   border-radius: 24px;
   border: 1px solid rgba(212, 164, 55, 0.25);
-  box-shadow: 0 10px 30px rgba(43, 26, 18, 0.07);
+  box-shadow: 0 10px 30px rgba(34, 26, 27, 0.07);
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   position: relative;
   overflow: hidden;
@@ -848,13 +848,13 @@
 
 .luxury-card:hover {
   transform: translateY(-6px);
-  box-shadow: 0 18px 44px rgba(43, 26, 18, 0.13);
+  box-shadow: 0 18px 44px rgba(34, 26, 27, 0.13);
   border-color: rgba(212, 164, 55, 0.5);
 }
 
 /* Gold Buttons & Gradients */
 .btn-gold {
-  background: linear-gradient(135deg, #d4a437 0%, #f0dc9f 100%);
+  background: linear-gradient(135deg, #D49B00 0%, #f0dc9f 100%);
   color: #211510 !important;
   font-weight: 800;
   border: none;
@@ -878,7 +878,7 @@
 
 .btn-outline-gold {
   background: transparent;
-  border: 2px solid #d4a437;
+  border: 2px solid #D49B00;
   color: #8a5a00 !important;
   font-weight: 700;
   border-radius: 999px;
@@ -892,14 +892,14 @@
 }
 
 .btn-outline-gold:hover {
-  background: #d4a437;
+  background: #D49B00;
   color: #211510 !important;
   transform: translateY(-2px);
   box-shadow: 0 6px 18px rgba(212, 164, 55, 0.3);
 }
 
 .text-gold-gradient {
-  background: linear-gradient(135deg, #b9852a 0%, #d4a437 50%, #8a5a00 100%);
+  background: linear-gradient(135deg, #b9852a 0%, #D49B00 50%, #8a5a00 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   display: inline-block;
@@ -908,7 +908,7 @@
 }
 
 .bg-gold {
-  background: linear-gradient(135deg, #d4a437 0%, #f0dc9f 100%) !important;
+  background: linear-gradient(135deg, #D49B00 0%, #f0dc9f 100%) !important;
   color: #211510 !important;
 }
 
@@ -942,7 +942,7 @@
 .luxury-card .form-control:focus,
 .luxury-card input:focus,
 .luxury-card textarea:focus {
-  border-color: #d4a437;
+  border-color: #D49B00;
   background: #ffffff;
   box-shadow: 0 0 0 4px rgba(212, 164, 55, 0.16);
   outline: none;

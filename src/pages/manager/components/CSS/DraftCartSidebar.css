@@ -1,10 +1,10 @@
 /* =========================================================
    DRAFT CART SIDEBAR
-   Fully responsive • Smooth animations
+   Fully responsive Ã¢â‚¬Â¢ Smooth animations
    ========================================================= */
 
 :root {
-  --ds-primary: #f7c600;
+  --ds-primary: #6B1D2A;
   --ds-primary-dark: #e0ad00;
   --ds-secondary: #5a1700;
   --ds-border: #ececec;
@@ -72,11 +72,11 @@
   cursor: pointer;
   white-space: nowrap;
   transition: background 0.25s ease, box-shadow 0.25s ease;
-  box-shadow: 0 6px 14px rgba(247, 198, 0, 0.32);
+  box-shadow: 0 6px 14px rgba(212, 155, 0, 0.32);
 }
 .new-draft-btn:hover {
   background: var(--ds-primary-dark);
-  box-shadow: 0 10px 22px rgba(247, 198, 0, 0.4);
+  box-shadow: 0 10px 22px rgba(212, 155, 0, 0.4);
 }
 .new-draft-btn:disabled { opacity: 0.6; cursor: not-allowed; }
 .new-draft-btn svg { transition: transform 0.3s ease; }
@@ -99,7 +99,7 @@
 .draft-search:focus-within {
   border-color: var(--ds-primary);
   background: #fff;
-  box-shadow: 0 0 0 4px rgba(247, 198, 0, 0.15);
+  box-shadow: 0 0 0 4px rgba(212, 155, 0, 0.15);
 }
 .draft-search svg { color: #888; font-size: 14px; flex-shrink: 0; }
 .draft-search input {
@@ -166,7 +166,7 @@
   background: var(--ds-primary);
   color: var(--ds-secondary);
   border-color: var(--ds-primary);
-  box-shadow: 0 4px 12px rgba(247, 198, 0, 0.4);
+  box-shadow: 0 4px 12px rgba(212, 155, 0, 0.4);
 }
 .draft-filter button em {
   font-style: normal;
@@ -271,7 +271,7 @@
 .draft-card.active {
   background: #fffbe6;
   border-color: var(--ds-primary);
-  box-shadow: 0 12px 28px rgba(247, 198, 0, 0.25);
+  box-shadow: 0 12px 28px rgba(212, 155, 0, 0.25);
 }
 .draft-card.active::before {
   content: "";

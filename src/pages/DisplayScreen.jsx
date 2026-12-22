@@ -18,6 +18,7 @@ import {
   FaCircle,
 } from "react-icons/fa";
 import "./CSS/DisplayScreen.css";
+import { buildWebSocketUrl } from "../utils/webSocketUrl";
 
 const DisplayScreen = () => {
   const { shopId: paramShopId } = useParams();
@@ -180,11 +181,7 @@ const DisplayScreen = () => {
 
   // Live WebSocket connection
   useEffect(() => {
-    const wsBase =
-      import.meta.env.VITE_WS_URL ||
-      `${window.location.protocol === "https:" ? "wss:" : "ws:"}//${window.location.hostname}:8000`;
-    const cleanWsBase = wsBase.endsWith("/") ? wsBase.slice(0, -1) : wsBase;
-    const wsUrl = `${cleanWsBase}/ws/display/${shopId}/`;
+    const wsUrl = buildWebSocketUrl(`/ws/display/${shopId}/`);
 
     let ws = null;
     let reconnectTimer = null;

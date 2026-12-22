@@ -22,43 +22,50 @@ const ManagerLayout = () => {
   }, []);
 
   const isKitchen = userRole === "preparing_staff";
+  const isPreparingStaffKDS =
+    isKitchen && location.pathname.includes("preparing-staff");
+  const hideManagerChrome = isWalkIn || isPreparingStaffKDS;
 
   return (
     <div className="admin-wrapper">
-      <ManagerSidebar
-        isOpen={sidebarOpen}
-        closeSidebar={() => setSidebarOpen(false)}
-      />
+      {!isPreparingStaffKDS && (
+        <ManagerSidebar
+          isOpen={sidebarOpen}
+          closeSidebar={() => setSidebarOpen(false)}
+        />
+      )}
 
       <div className="admin-content">
-        <header className="admin-topbar">
-          <button
-            className="admin-menu-toggle d-lg-none"
-            onClick={() => setSidebarOpen((prev) => !prev)}
-            aria-label="Toggle Sidebar Navigation"
-          >
-            <FaBars />
-          </button>
+        {!hideManagerChrome && (
+          <header className="admin-topbar">
+            <button
+              className="admin-menu-toggle d-lg-none"
+              onClick={() => setSidebarOpen((prev) => !prev)}
+              aria-label="Toggle Sidebar Navigation"
+            >
+              <FaBars />
+            </button>
 
-          <div className="admin-topbar-info">
-            <h4 className="admin-topbar-title">
-              {isKitchen ? "🍳 Kitchen Station" : "👔 Manager Panel"}
-            </h4>
-            {shopName && (
-              <span className="admin-topbar-shop">
-                <FaStore className="me-1" /> {shopName}
+            <div className="admin-topbar-info">
+              <h4 className="admin-topbar-title">
+                {isKitchen ? "🍳 Kitchen Station" : "👔 Manager Panel"}
+              </h4>
+              {shopName && (
+                <span className="admin-topbar-shop">
+                  <FaStore className="me-1" /> {shopName}
+                </span>
+              )}
+            </div>
+
+            <div className="admin-topbar-status ms-auto">
+              <span className="live-status-pill">
+                <FaDotCircle className="live-pulse-dot" />
+                <span className="d-none d-sm-inline">{isKitchen ? "Kitchen Active" : "Store Live"}</span>
+                <span className="d-sm-none">Live</span>
               </span>
-            )}
-          </div>
-
-          <div className="admin-topbar-status ms-auto">
-            <span className="live-status-pill">
-              <FaDotCircle className="live-pulse-dot" />
-              <span className="d-none d-sm-inline">{isKitchen ? "Kitchen Active" : "Store Live"}</span>
-              <span className="d-sm-none">Live</span>
-            </span>
-          </div>
-        </header>
+            </div>
+          </header>
+        )}
 
         <main className="admin-page-content">
           <Outlet />

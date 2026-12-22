@@ -117,9 +117,9 @@
 }
 
 .nav-tabs .nav-link.active {
-  background: #f7c600;
+  background: #6B1D2A;
   color: #1a202c;
-  box-shadow: 0 2px 8px rgba(247, 198, 0, 0.3);
+  box-shadow: 0 2px 8px rgba(212, 155, 0, 0.3);
 }
 
 .nav-tabs .nav-link:hover:not(.active) {
@@ -127,7 +127,7 @@
 }
 
 .btn-orange {
-  background: #f7c600;
+  background: #6B1D2A;
   color: #1a202c;
   border: none;
   padding: 0.6rem 2rem;

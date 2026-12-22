@@ -1,5 +1,5 @@
 /* ===================================================
-   CART DRAWER — DOMINO'S STYLE SLIDE-OVER
+   CART DRAWER Ã¢â‚¬â€ DOMINO'S STYLE SLIDE-OVER
    =================================================== */
 
 .cart-drawer-overlay {
@@ -26,7 +26,7 @@
   width: 420px;
   max-width: 100vw;
   height: 100vh;
-  background: #fffaf1;
+  background: #FFFFFF;
   z-index: 10001;
   box-shadow: -10px 0 50px rgba(0, 0, 0, 0.25);
   display: flex;
@@ -50,12 +50,12 @@
 
 .cart-drawer-header {
   padding: 20px 24px;
-  background: #430a15;
-  color: #faf3e6;
+  background: #4E121D;
+  color: #F7F3F2;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border-bottom: 2px solid #d4a437;
+  border-bottom: 2px solid #D49B00;
 }
 
 .cart-drawer-header h3 {
@@ -69,9 +69,9 @@
 }
 
 .cart-drawer-close {
-  background: rgba(250, 243, 230, 0.12);
+  background: rgba(247, 243, 242, 0.12);
   border: none;
-  color: #faf3e6;
+  color: #F7F3F2;
   width: 36px;
   height: 36px;
   border-radius: 50%;
@@ -84,7 +84,7 @@
 }
 
 .cart-drawer-close:hover {
-  background: rgba(250, 243, 230, 0.25);
+  background: rgba(247, 243, 242, 0.25);
 }
 
 .cart-drawer-body {
@@ -96,7 +96,7 @@
 .cart-empty-state {
   text-align: center;
   padding: 60px 20px;
-  color: #8a766b;
+  color: #6E5F61;
 }
 
 .cart-loading-state {
@@ -105,7 +105,7 @@
   place-items: center;
   align-content: center;
   gap: 14px;
-  color: #8a766b;
+  color: #6E5F61;
 }
 
 .cart-loading-state p {
@@ -116,8 +116,8 @@
 .cart-loading-spinner {
   width: 34px;
   height: 34px;
-  border: 3px solid rgba(109, 19, 34, 0.16);
-  border-top-color: #6d1322;
+  border: 3px solid rgba(107, 29, 42, 0.16);
+  border-top-color: #6B1D2A;
   border-radius: 50%;
   animation: cart-spin 0.8s linear infinite;
 }
@@ -130,7 +130,7 @@
 
 .cart-empty-icon {
   font-size: 3.5rem;
-  color: #d4a437;
+  color: #D49B00;
   margin-bottom: 16px;
   opacity: 0.8;
 }
@@ -138,7 +138,7 @@
 .cart-empty-state h4 {
   margin: 0 0 8px;
   font-family: "Fraunces", Georgia, serif;
-  color: #2b1a12;
+  color: #221A1B;
   font-size: 1.3rem;
 }
 
@@ -149,9 +149,9 @@
   padding: 16px;
   background: #ffffff;
   border-radius: 16px;
-  border: 1px solid rgba(109, 19, 34, 0.12);
+  border: 1px solid rgba(107, 29, 42, 0.12);
   margin-bottom: 14px;
-  box-shadow: 0 4px 12px rgba(43, 26, 18, 0.05);
+  box-shadow: 0 4px 12px rgba(34, 26, 27, 0.05);
 }
 
 .cart-item-img {
@@ -171,19 +171,19 @@
   margin: 0 0 4px;
   font-size: 0.95rem;
   font-weight: 700;
-  color: #2b1a12;
+  color: #221A1B;
 }
 
 .cart-item-price {
   font-weight: 800;
-  color: #6d1322;
+  color: #6B1D2A;
   font-size: 0.95rem;
 }
 
 .cart-item-unit-price {
   display: block;
   margin-bottom: 3px;
-  color: #8a766b;
+  color: #6E5F61;
   font-size: 0.76rem;
 }
 
@@ -201,7 +201,7 @@
   border: none;
   font-size: 1rem;
   font-weight: 700;
-  color: #6d1322;
+  color: #6B1D2A;
   cursor: pointer;
   width: 22px;
   height: 22px;
@@ -228,7 +228,7 @@
 .cart-drawer-footer {
   padding: 20px;
   background: #ffffff;
-  border-top: 1px solid rgba(109, 19, 34, 0.12);
+  border-top: 1px solid rgba(107, 29, 42, 0.12);
   box-shadow: 0 -6px 20px rgba(0, 0, 0, 0.06);
 }
 
@@ -237,7 +237,7 @@
   justify-content: space-between;
   margin-bottom: 8px;
   font-size: 0.9rem;
-  color: #8a766b;
+  color: #6E5F61;
 }
 
 .delivery-free-value {
@@ -246,7 +246,7 @@
 }
 
 .delivery-charge-value {
-  color: #6d1322;
+  color: #6B1D2A;
   font-weight: 800;
 }
 
@@ -303,16 +303,16 @@
   justify-content: space-between;
   margin: 12px 0 16px;
   padding-top: 10px;
-  border-top: 1px dashed rgba(109, 19, 34, 0.2);
+  border-top: 1px dashed rgba(107, 29, 42, 0.2);
   font-size: 1.15rem;
   font-weight: 800;
-  color: #2b1a12;
+  color: #221A1B;
 }
 
 .cart-checkout-btn {
   width: 100%;
   padding: 16px;
-  background: linear-gradient(135deg, #6d1322 0%, #430a15 100%);
+  background: linear-gradient(135deg, #6B1D2A 0%, #4E121D 100%);
   color: #f0dc9f;
   border: none;
   border-radius: 999px;
@@ -324,11 +324,11 @@
   align-items: center;
   justify-content: center;
   gap: 10px;
-  box-shadow: 0 10px 24px rgba(109, 19, 34, 0.35);
+  box-shadow: 0 10px 24px rgba(107, 29, 42, 0.35);
   transition: transform 0.2s, box-shadow 0.2s;
 }
 
 .cart-checkout-btn:hover {
   transform: translateY(-2px);
-  box-shadow: 0 14px 30px rgba(109, 19, 34, 0.45);
+  box-shadow: 0 14px 30px rgba(107, 29, 42, 0.45);
 }

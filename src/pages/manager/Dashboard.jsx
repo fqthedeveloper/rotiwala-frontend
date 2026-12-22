@@ -233,7 +233,8 @@ function TokenQuickBar({ onActionSuccess }) {
 function QuickActions({ isPreparingStaff, navigate }) {
   const actions = isPreparingStaff
     ? [
-        { key: "view-orders", label: "Kitchen Orders Queue", icon: FaListUl, path: "/manager/orders" },
+        { key: "kds", label: "Kitchen KDS", icon: FaUtensils, path: "/manager/preparing-staff" },
+        { key: "new-order", label: "New Order", icon: FaPlus, path: "/manager/walkin" },
         { key: "display", label: "📺 TV Waiting Board", icon: FaTv, path: "/display", external: true },
         { key: "profile", label: "My Profile & Password", icon: FaKey, path: "/manager/profile" },
       ]

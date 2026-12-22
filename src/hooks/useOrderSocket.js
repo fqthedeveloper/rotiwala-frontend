@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import baseURL from "../service/api";
+import { buildWebSocketUrl } from "../utils/webSocketUrl";
 
 
 export default function useOrderSocket(
@@ -11,9 +11,7 @@ export default function useOrderSocket(
     if (!orderId) return;
 
     const ws =
-      new WebSocket(
-        `ws://127.0.0.1:8000/ws/orders/${orderId}/`
-      );
+      new WebSocket(buildWebSocketUrl(`/ws/orders/${orderId}/`));
 
     ws.onopen = () => {
       console.log(

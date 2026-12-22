@@ -84,7 +84,7 @@
   transform: translateX(2px);
 }
 .sidebar-nav a.active {
-  background: #f7c600;
+  background: #6B1D2A;
   color: #1a1200;
   font-weight: 700;
 }
@@ -170,7 +170,7 @@
 }
 
 .admin-menu-toggle:hover {
-  background: linear-gradient(135deg, #fde68a, #f59e0b);
+  background: linear-gradient(135deg, #fde68a, #D49B00);
   color: #78350f;
   transform: translateY(-2px);
   box-shadow: 0 4px 14px rgba(245, 158, 11, 0.35);

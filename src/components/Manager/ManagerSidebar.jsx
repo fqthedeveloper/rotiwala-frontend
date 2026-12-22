@@ -111,9 +111,16 @@ const ManagerSidebar = ({ isOpen, closeSidebar, isCollapsed = false }) => {
 
           {expandedSections.orders && (
             <>
-              <NavLink to="/manager/orders" onClick={closeSidebar}>
+              <NavLink
+                to={
+                  isPreparingStaff
+                    ? "/manager/preparing-staff"
+                    : "/manager/orders"
+                }
+                onClick={closeSidebar}
+              >
                 <i className="bi bi-bag"></i>
-                Orders
+                {isPreparingStaff ? "Kitchen KDS" : "Orders"}
               </NavLink>
               {!isPreparingStaff && (
                 <NavLink to="/manager/walkin" onClick={closeSidebar}>

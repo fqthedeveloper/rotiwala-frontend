@@ -32,7 +32,7 @@
 .input-box:focus-within, .textarea-box:focus-within {
   border-color: var(--primary);
   background: #fff;
-  box-shadow: 0 0 0 4px rgba(247, 198, 0, 0.15);
+  box-shadow: 0 0 0 4px rgba(212, 155, 0, 0.15);
 }
 .input-box svg, .textarea-box svg { color: #888; flex-shrink: 0; }
 .input-box input, .textarea-box textarea {
@@ -112,7 +112,7 @@
   background: var(--primary);
   border-color: var(--primary);
   color: var(--secondary);
-  box-shadow: 0 8px 18px rgba(247, 198, 0, 0.35);
+  box-shadow: 0 8px 18px rgba(212, 155, 0, 0.35);
 }
 .payment-btn.active.paid { background: #2e9d45; border-color: #2e9d45; color: #fff; }
 .payment-btn.active.unpaid { background: #d83b3b; border-color: #d83b3b; color: #fff; }

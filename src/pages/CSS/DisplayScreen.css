@@ -9,7 +9,7 @@
   --ds-bg-card: #111827;
   --ds-border-color: #1e293b;
 
-  --ds-prep-color: #f59e0b;
+  --ds-prep-color: #D49B00;
   --ds-prep-glow: rgba(245, 158, 11, 0.35);
   --ds-prep-card-border: rgba(245, 158, 11, 0.4);
 
@@ -380,7 +380,7 @@
 }
 
 .prep-count {
-  background: #f59e0b;
+  background: #D49B00;
   color: #0f172a;
 }
 
@@ -455,7 +455,7 @@
 }
 
 .prep-order-card:hover {
-  border-color: #f59e0b;
+  border-color: #D49B00;
 }
 
 .ready-order-card {
@@ -641,7 +641,7 @@
 .progress-bar-moving {
   width: 50%;
   height: 100%;
-  background: linear-gradient(90deg, transparent 0%, #f59e0b 50%, transparent 100%);
+  background: linear-gradient(90deg, transparent 0%, #D49B00 50%, transparent 100%);
   animation: moveBar 2s infinite linear;
 }
 

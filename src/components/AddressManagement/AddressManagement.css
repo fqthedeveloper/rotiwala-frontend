@@ -21,7 +21,7 @@
 }
 
 .btn-add {
-  background-color: #f7c600;
+  background-color: #6B1D2A;
   border: none;
   color: #1a202c;
   padding: 0.5rem 1.2rem;
@@ -63,7 +63,7 @@
 }
 
 .address-card.default {
-  border-left-color: #f7c600;
+  border-left-color: #6B1D2A;
   background: #fffbef;
 }
 
@@ -81,7 +81,7 @@
 }
 
 .default-badge {
-  background: #f7c600;
+  background: #6B1D2A;
   color: #1a202c;
   padding: 0.15rem 0.6rem;
   border-radius: 50px;

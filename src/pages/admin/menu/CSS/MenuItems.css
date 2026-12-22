@@ -4,7 +4,7 @@
    VARIABLES & CONTAINER BASE
    ========================================================= */
 :root {
-  --menu-gold: #f59e0b;
+  --menu-gold: #D49B00;
   --menu-gold-dark: #d97706;
   --menu-gold-light: #fef3c7;
   --menu-dark: #1e293b;
@@ -78,7 +78,7 @@
 }
 
 .menu-btn-primary {
-  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  background: linear-gradient(135deg, #D49B00 0%, #d97706 100%);
   color: #fff;
   border: none;
   font-weight: 700;

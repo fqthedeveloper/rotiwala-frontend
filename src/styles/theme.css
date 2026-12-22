@@ -1,26 +1,42 @@
 :root {
 
-  --primary: #F7C600;
-  --primary-dark: #E3B400;
+  --primary: #6B1D2A;
+  --primary-dark: #4E121D;
+  --primary-light: #FDF2F4;
 
-  --secondary: #5A1700;
-  --secondary-light: #7A2600;
+  --secondary: #7B1E2B;
+  --secondary-light: #6B1D2A;
 
-  --light-yellow: #FFF4BF;
+  --light-yellow: #FDF2F4;
 
-  --bg-light: #FFFBE6;
+  --bg: #ECE7E5;
+  --bg-light: #F7F3F2;
 
   --white: #ffffff;
 
-  --text-dark: #2B0C00;
+  --text-dark: #221A1B;
+  --text-muted: #6E5F61;
 
-  --border: #E5D08A;
+  --border: #E5DDD9;
 
-  --success: #198754;
-  --danger: #dc3545;
+  --success: #1E7E45;
+  --danger: #D93025;
+  --accent: #D49B00;
+  --terracotta: #C65D00;
+  --saffron: #D49B00;
+  --saffron-gold: #FACC15;
 
   --shadow:
-    0 4px 20px rgba(90,23,0,.12);
+    0 4px 20px rgba(34,26,27,.12);
+
+  --bs-primary: #6B1D2A;
+  --bs-primary-rgb: 107, 29, 42;
+  --bs-secondary: #7B1E2B;
+  --bs-secondary-rgb: 123, 30, 43;
+  --bs-success: #1E7E45;
+  --bs-danger: #D93025;
+  --bs-warning: #D49B00;
+  --bs-warning-rgb: 212, 155, 0;
 }
 
 /* Utility: force dark readable text on pale/cream backgrounds
@@ -32,36 +48,36 @@
 .bg-cream a { color: var(--secondary) !important; }
 
 .customer-theme {
-  --primary: #d4a437;
-  --primary-dark: #b58d2a;
-  --primary-light: #f0dc9f;
-  --secondary: #430a15;
-  --secondary-light: #6d1322;
-  --terracotta: #b83227;
-  --saffron: #f59e0b;
-  --saffron-gold: #fbbf24;
-  --accent: #d4a437;
-  --bg: #faf3e6;
-  --bg-light: #fffaf1;
+  --primary: #6B1D2A;
+  --primary-dark: #4E121D;
+  --primary-light: #FDF2F4;
+  --secondary: #7B1E2B;
+  --secondary-light: #6B1D2A;
+  --terracotta: #C65D00;
+  --saffron: #D49B00;
+  --saffron-gold: #FACC15;
+  --accent: #D49B00;
+  --bg: #ECE7E5;
+  --bg-light: #F7F3F2;
   --white: #ffffff;
-  --text-dark: #2b1a12;
-  --text-muted: #7e6a6f;
-  --border: rgba(109, 19, 34, 0.18);
-  --shadow: 0 20px 70px rgba(67, 10, 21, 0.12);
-  --shadow-soft: 0 8px 24px rgba(67, 10, 21, 0.08);
-  --shadow-strong: 0 18px 50px rgba(67, 10, 21, 0.18);
+  --text-dark: #221A1B;
+  --text-muted: #6E5F61;
+  --border: #E5DDD9;
+  --shadow: 0 20px 70px rgba(34, 26, 27, 0.12);
+  --shadow-soft: 0 8px 24px rgba(34, 26, 27, 0.08);
+  --shadow-strong: 0 18px 50px rgba(34, 26, 27, 0.18);
   --radius-sm: 14px;
   --radius-md: 22px;
   --radius-lg: 30px;
-  --grad-hero: linear-gradient(135deg, #430a15 0%, #6d1322 45%, #d4a437 100%);
-  --hero-glow: rgba(212, 175, 55, 0.18);
+  --grad-hero: linear-gradient(135deg, #4E121D 0%, #6B1D2A 55%, #7B1E2B 100%);
+  --hero-glow: rgba(212, 155, 0, 0.18);
 }
 
 .customer-theme .btn-primary,
 .customer-theme .btn-primary-custom,
 .customer-theme .btn-warning {
-  background: linear-gradient(135deg, #d4af37, #f7ddb4);
-  color: #23131e;
+  background: linear-gradient(135deg, #4E121D, #6B1D2A);
+  color: #ffffff;
   border: none;
   font-weight: 700;
 }
@@ -69,18 +85,18 @@
 .customer-theme .btn-primary:hover,
 .customer-theme .btn-primary-custom:hover,
 .customer-theme .btn-warning:hover {
-  background: linear-gradient(135deg, #b58d2a, #f0d69a);
+  background: linear-gradient(135deg, #4E121D, #7B1E2B);
 }
 
 .customer-theme .btn-secondary {
-  background: #3c1624;
+  background: #4E121D;
   color: #fff;
   border: none;
   font-weight: 600;
 }
 
 .customer-theme .btn-secondary:hover {
-  background: #501d32;
+  background: #6B1D2A;
 }
 
 /* Domino's-style Badge & Cart Utilities */
@@ -107,13 +123,13 @@
 .rw-stepper {
   display: inline-flex;
   align-items: center;
-  background: #6d1322;
+  background: #6B1D2A;
   color: #fff;
   border-radius: 999px;
   padding: 3px 8px;
   gap: 10px;
   font-weight: 800;
-  box-shadow: 0 4px 14px rgba(109, 19, 34, 0.35);
+  box-shadow: 0 4px 14px rgba(107, 29, 42, 0.35);
 }
 .rw-stepper button {
   background: transparent;
@@ -136,5 +152,79 @@
   font-size: 0.95rem;
   min-width: 18px;
   text-align: center;
+}
+
+/* Shared POS/KDS website theme */
+body {
+  background: var(--bg);
+  color: var(--text-dark);
+}
+
+a {
+  color: var(--primary);
+}
+
+.btn-primary,
+.btn-warning,
+.btn-info,
+.btn-primary-custom {
+  --bs-btn-bg: var(--primary) !important;
+  --bs-btn-border-color: var(--primary) !important;
+  --bs-btn-hover-bg: var(--primary-dark) !important;
+  --bs-btn-hover-border-color: var(--primary-dark) !important;
+  --bs-btn-active-bg: var(--primary-dark) !important;
+  --bs-btn-active-border-color: var(--primary-dark) !important;
+  --bs-btn-disabled-bg: var(--primary) !important;
+  --bs-btn-disabled-border-color: var(--primary) !important;
+  background: var(--primary) !important;
+  border-color: var(--primary) !important;
+  color: #ffffff !important;
+}
+
+.btn-outline-primary,
+.btn-outline-warning {
+  --bs-btn-color: var(--primary) !important;
+  --bs-btn-border-color: var(--primary) !important;
+  --bs-btn-hover-bg: var(--primary) !important;
+  --bs-btn-hover-border-color: var(--primary) !important;
+  --bs-btn-active-bg: var(--primary) !important;
+  --bs-btn-active-border-color: var(--primary) !important;
+  color: var(--primary) !important;
+  border-color: var(--primary) !important;
+}
+
+.text-primary,
+.text-warning,
+.link-primary {
+  color: var(--primary) !important;
+}
+
+.bg-primary,
+.bg-warning {
+  background-color: var(--primary) !important;
+}
+
+.border-primary,
+.border-warning {
+  border-color: var(--primary) !important;
+}
+
+.nav-pills .nav-link.active,
+.pagination .page-item.active .page-link,
+.form-check-input:checked,
+.progress-bar {
+  background-color: var(--primary) !important;
+  border-color: var(--primary) !important;
+}
+
+.sidebar-nav a.active {
+  background: var(--primary) !important;
+  color: #ffffff !important;
+}
+
+.admin-menu-toggle {
+  background: var(--primary-light) !important;
+  border-color: var(--primary) !important;
+  color: var(--primary) !important;
 }
 

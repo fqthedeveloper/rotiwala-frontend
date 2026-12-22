@@ -1,7 +1,7 @@
 /* ContentManagement.css - Responsive, Animated, and Smooth styling for Marquee, Testimonials, and Video Management */
 
 :root {
-  --cnt-primary: #f59e0b;
+  --cnt-primary: #D49B00;
   --cnt-primary-hover: #d97706;
   --cnt-bg: #f8fafc;
   --cnt-card: #ffffff;
@@ -10,7 +10,7 @@
   --cnt-muted: #64748b;
   --cnt-success: #10b981;
   --cnt-danger: #ef4444;
-  --cnt-warning: #f59e0b;
+  --cnt-warning: #D49B00;
 }
 
 .cnt-container {
@@ -130,7 +130,7 @@
   left: 0.85rem;
   top: 50%;
   transform: translateY(-50%);
-  background: #f59e0b;
+  background: #D49B00;
   color: #000;
   font-size: 0.725rem;
   font-weight: 800;
@@ -245,7 +245,7 @@
 }
 
 .cnt-btn-primary {
-  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  background: linear-gradient(135deg, #D49B00 0%, #d97706 100%);
   color: #ffffff;
   box-shadow: 0 4px 12px rgba(245, 158, 11, 0.25);
 }
@@ -440,7 +440,7 @@
   width: 52px;
   height: 52px;
   border-radius: 50%;
-  background: #f59e0b;
+  background: #D49B00;
   color: #ffffff;
   display: flex;
   align-items: center;
@@ -486,7 +486,7 @@
 .cnt-stars {
   display: flex;
   gap: 0.2rem;
-  color: #f59e0b;
+  color: #D49B00;
   margin-bottom: 0.85rem;
 }
 

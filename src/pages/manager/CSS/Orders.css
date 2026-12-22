@@ -79,15 +79,15 @@
   user-select: none;
 }
 .stat-card.active {
-  border-left-color: #f7c600;
+  border-left-color: #6B1D2A;
   background: #fffdf0;
-  box-shadow: 0 8px 25px rgba(247, 198, 0, 0.2);
+  box-shadow: 0 8px 25px rgba(212, 155, 0, 0.2);
 }
 .stat-card::before {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, rgba(247, 198, 0, 0.08), transparent);
+  background: linear-gradient(135deg, rgba(212, 155, 0, 0.08), transparent);
   opacity: 0;
   transition: opacity 0.3s ease;
 }
@@ -118,7 +118,7 @@
 .stat-card.accepted  { border-left-color: #17a2b8; }
 .stat-card.preparing { border-left-color: #0d6efd; }
 .stat-card.ready     { border-left-color: #198754; }
-.stat-card.revenue   { border-left-color: #f7c600; }
+.stat-card.revenue   { border-left-color: #6B1D2A; }
 .stat-card.total     { border-left-color: #5a1700; }
 
 /* ============ FILTERS ============ */
@@ -150,7 +150,7 @@
 }
 .search-box:focus-within,
 .date-box:focus-within {
-  border-color: #f7c600;
+  border-color: #6B1D2A;
   background: #fffdf2;
 }
 .search-box svg,
@@ -225,8 +225,8 @@
   white-space: nowrap;
 }
 .refresh-btn:hover {
-  background: #f7c600;
-  border-color: #f7c600;
+  background: #6B1D2A;
+  border-color: #6B1D2A;
   transform: scale(1.02);
 }
 .refresh-btn:active { transform: scale(0.97); }
@@ -618,10 +618,10 @@
   flex-shrink: 0;
   z-index: 1;
 }
-.timeline-dot.ordered   { background: #f7c600; box-shadow: 0 0 0 2px #f7c600; }
+.timeline-dot.ordered   { background: #6B1D2A; box-shadow: 0 0 0 2px #6B1D2A; }
 .timeline-dot.accepted  { background: #17a2b8; box-shadow: 0 0 0 2px #17a2b8; }
 .timeline-dot.ready     { background: #198754; box-shadow: 0 0 0 2px #198754; }
-.timeline-dot.paid      { background: #f7c600; box-shadow: 0 0 0 2px #f7c600; }
+.timeline-dot.paid      { background: #6B1D2A; box-shadow: 0 0 0 2px #6B1D2A; }
 .timeline-dot.collected { background: #212529; box-shadow: 0 0 0 2px #212529; }
 .timeline-content {
   display: flex;
@@ -765,7 +765,7 @@
 .loading-spinner {
   width: 70px;
   height: 70px;
-  border: 6px solid #f7c600;
+  border: 6px solid #6B1D2A;
   border-top: 6px solid transparent;
   border-radius: 50%;
   animation: spin 0.9s linear infinite;
@@ -912,7 +912,7 @@
 .token-badge-highlight {
   display: inline-flex;
   align-items: center;
-  background: linear-gradient(135deg, #f59e0b, #d97706);
+  background: linear-gradient(135deg, #D49B00, #d97706);
   color: #ffffff;
   font-weight: 800;
   font-size: 13px;
@@ -952,7 +952,7 @@
   gap: 6px;
 }
 .delivery-box-header h6 svg {
-  color: #f59e0b;
+  color: #D49B00;
   font-size: 14px;
 }
 .delivery-reassign-btn {
@@ -1024,7 +1024,7 @@
   color: #d97706;
 }
 .assign-driver-sm-btn {
-  background: linear-gradient(135deg, #f59e0b, #d97706);
+  background: linear-gradient(135deg, #D49B00, #d97706);
   color: #fff;
   border: none;
   font-size: 11px;
@@ -1044,7 +1044,7 @@
 
 /* Assign Driver action button */
 .btn-action.assign {
-  background: linear-gradient(135deg, #f59e0b, #d97706);
+  background: linear-gradient(135deg, #D49B00, #d97706);
   color: #fff;
   box-shadow: 0 4px 14px rgba(245, 158, 11, 0.3);
 }
@@ -1057,7 +1057,7 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  background: linear-gradient(135deg, #D49B00 0%, #d97706 100%);
   color: #fff;
   padding: 8px 16px;
   border-radius: 10px;

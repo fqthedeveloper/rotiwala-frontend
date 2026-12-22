@@ -178,3 +178,56 @@ export const getActiveDiscounts = async (shopId) => {
     throw error;
   }
 };
+
+/*
+=========================================
+FAST BILLING POS ENDPOINTS
+=========================================
+*/
+export const getPosMeta = async (shopId = null) => {
+  const params = shopId ? { shop_id: shopId } : {};
+  const response = await api.get("/orders/walkin/pos/meta/", { params });
+  return response.data;
+};
+
+export const getPosContacts = async ({ q = "", tab = "ALL" } = {}) => {
+  const response = await api.get("/orders/walkin/pos/contacts/", {
+    params: { q, tab },
+  });
+  return response.data;
+};
+
+export const savePosContact = async ({ phone, name, is_fav = false }) => {
+  const response = await api.post("/orders/walkin/pos/contacts/", {
+    phone,
+    name,
+    is_fav,
+  });
+  return response.data;
+};
+
+export const togglePosContactFav = async (contactId) => {
+  const response = await api.patch(
+    `/orders/walkin/pos/contacts/${contactId}/toggle-fav/`
+  );
+  return response.data;
+};
+
+export const getPosHistory = async ({ tab = "COMPLETED", q = "", shopId = null } = {}) => {
+  const params = { tab, q };
+  if (shopId) params.shop_id = shopId;
+  const response = await api.get("/orders/walkin/pos/history/", { params });
+  return response.data;
+};
+
+export const placePosOrder = async (payload) => {
+  const response = await api.post("/orders/walkin/pos/place/", payload);
+  return response.data;
+};
+
+export const cancelPosOrder = async (orderId, reason) => {
+  const response = await api.post(`/orders/walkin/pos/${orderId}/cancel/`, {
+    reason,
+  });
+  return response.data;
+};

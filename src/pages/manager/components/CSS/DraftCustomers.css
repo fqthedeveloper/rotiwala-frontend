@@ -46,7 +46,7 @@
 .new-btn:hover {
   background: var(--primary-dark);
   transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(247, 198, 0, 0.35);
+  box-shadow: 0 8px 20px rgba(212, 155, 0, 0.35);
 }
 .new-btn:active { transform: scale(0.96); }
 .new-btn svg { transition: transform 0.3s ease; }
@@ -81,7 +81,7 @@
 .draft-card.active {
   background: #fffbe6;
   border-color: var(--primary);
-  box-shadow: 0 12px 30px rgba(247, 198, 0, 0.25);
+  box-shadow: 0 12px 30px rgba(212, 155, 0, 0.25);
 }
 .draft-card.active::before {
   content: "";

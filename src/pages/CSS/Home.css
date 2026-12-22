@@ -1,6 +1,6 @@
 /* ===================================================
-   ROTI WALA — HOME PAGE
-   Editorial Tandoor — Maroon, Cream, Gold & Charcoal
+   ROTI WALA Ã¢â‚¬â€ HOME PAGE
+   Editorial Tandoor Ã¢â‚¬â€ Maroon, Cream, Gold & Charcoal
    =================================================== */
 
 @import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&family=Manrope:wght@400;500;600;700;800&display=swap");
@@ -8,24 +8,24 @@
 :root {
   --rw-ink: #161009;
   --rw-ink-2: #211510;
-  --rw-cream: #faf3e6;
+  --rw-cream: #F7F3F2;
   --rw-cream-2: #f2e6d0;
-  --rw-maroon: #6d1322;
-  --rw-maroon-deep: #430a15;
-  --rw-gold: #d4a437;
+  --rw-maroon: #6B1D2A;
+  --rw-maroon-deep: #4E121D;
+  --rw-gold: #D49B00;
   --rw-gold-soft: #efdcae;
-  --rw-text: #2b1a12;
-  --rw-muted: #8a766b;
-  --rw-card: #fffaf1;
-  --rw-line: rgba(109, 19, 34, 0.12);
-  --rw-shadow-sm: 0 6px 20px rgba(43, 26, 18, 0.07);
-  --rw-shadow-md: 0 14px 40px rgba(43, 26, 18, 0.11);
-  --rw-shadow-lg: 0 26px 70px rgba(43, 26, 18, 0.16);
+  --rw-text: #221A1B;
+  --rw-muted: #6E5F61;
+  --rw-card: #FFFFFF;
+  --rw-line: rgba(107, 29, 42, 0.12);
+  --rw-shadow-sm: 0 6px 20px rgba(34, 26, 27, 0.07);
+  --rw-shadow-md: 0 14px 40px rgba(34, 26, 27, 0.11);
+  --rw-shadow-lg: 0 26px 70px rgba(34, 26, 27, 0.16);
   --rw-r-sm: 14px;
   --rw-r-md: 22px;
   --rw-r-lg: 34px;
-  --rw-grad-gold: linear-gradient(135deg, #b9852a 0%, #d4a437 45%, #f0dc9f 100%);
-  --rw-grad-maroon: linear-gradient(135deg, #430a15 0%, #6d1322 60%, #8f1d2c 100%);
+  --rw-grad-gold: linear-gradient(135deg, #b9852a 0%, #D49B00 45%, #f0dc9f 100%);
+  --rw-grad-maroon: linear-gradient(135deg, #4E121D 0%, #6B1D2A 60%, #8f1d2c 100%);
   --rw-ease: cubic-bezier(0.22, 1, 0.36, 1);
   --rw-serif: "Fraunces", Georgia, serif;
   --rw-sans: "Manrope", "Plus Jakarta Sans", system-ui, sans-serif;
@@ -75,34 +75,34 @@
 }
 .rw-btn-gold {
   background: var(--rw-grad-gold);
-  color: #2b1a12;
+  color: #221A1B;
   box-shadow: 0 16px 40px rgba(212, 164, 55, 0.35);
 }
 .rw-btn-gold:hover { box-shadow: 0 22px 54px rgba(212, 164, 55, 0.5); }
 .rw-btn-ghost {
-  background: rgba(250, 243, 230, 0.08);
-  border: 1px solid rgba(250, 243, 230, 0.28);
+  background: rgba(247, 243, 242, 0.08);
+  border: 1px solid rgba(247, 243, 242, 0.28);
   color: var(--rw-cream);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
 }
-.rw-btn-ghost:hover { background: rgba(250, 243, 230, 0.16); }
+.rw-btn-ghost:hover { background: rgba(247, 243, 242, 0.16); }
 .rw-btn-maroon {
   background: var(--rw-grad-maroon);
   color: var(--rw-cream);
-  box-shadow: 0 12px 30px rgba(109, 19, 34, 0.32);
+  box-shadow: 0 12px 30px rgba(107, 29, 42, 0.32);
 }
-.rw-btn-maroon:hover { box-shadow: 0 18px 42px rgba(109, 19, 34, 0.45); }
+.rw-btn-maroon:hover { box-shadow: 0 18px 42px rgba(107, 29, 42, 0.45); }
 .rw-btn-outline {
   background: transparent;
-  border: 1.5px solid rgba(109, 19, 34, 0.3);
+  border: 1.5px solid rgba(107, 29, 42, 0.3);
   color: var(--rw-maroon);
 }
 .rw-btn-outline:hover { border-color: var(--rw-maroon); }
 .rw-btn-block { width: 100%; }
 
 /* ===================================================
-   HERO — dark charcoal, amber glow, masked reveal
+   HERO Ã¢â‚¬â€ dark charcoal, amber glow, masked reveal
 =================================================== */
 .rw-hero {
   position: relative;
@@ -117,7 +117,7 @@
   margin-bottom: 0;
   background:
     radial-gradient(ellipse 60% 50% at 78% 30%, rgba(212, 164, 55, 0.16), transparent 60%),
-    radial-gradient(ellipse 50% 45% at 12% 85%, rgba(109, 19, 34, 0.55), transparent 65%),
+    radial-gradient(ellipse 50% 45% at 12% 85%, rgba(107, 29, 42, 0.55), transparent 65%),
     var(--rw-ink);
   color: var(--rw-cream);
   isolation: isolate;
@@ -144,7 +144,7 @@
 .rw-hero-grain {
   position: absolute;
   inset: 0;
-  background-image: radial-gradient(rgba(250, 243, 230, 0.07) 1px, transparent 1px);
+  background-image: radial-gradient(rgba(247, 243, 242, 0.07) 1px, transparent 1px);
   background-size: 4px 4px;
   z-index: 1;
   pointer-events: none;
@@ -162,7 +162,7 @@
 .rw-ring-b {
   width: 420px; height: 420px;
   bottom: -160px; left: -120px;
-  border-color: rgba(109, 19, 34, 0.5);
+  border-color: rgba(107, 29, 42, 0.5);
   animation-direction: reverse;
   animation-duration: 80s;
 }
@@ -180,7 +180,7 @@
   align-items: center;
   gap: 10px;
   margin: 0;
-  background: rgba(250, 243, 230, 0.07);
+  background: rgba(247, 243, 242, 0.07);
   border: 1px solid rgba(212, 164, 55, 0.35);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
@@ -222,7 +222,7 @@
 .rw-hero-sub {
   font-size: 1.08rem;
   line-height: 1.8;
-  color: rgba(250, 243, 230, 0.72);
+  color: rgba(247, 243, 242, 0.72);
   max-width: 520px;
   margin: 0 0 36px;
 }
@@ -251,7 +251,7 @@
   font-size: 0.8rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: rgba(250, 243, 230, 0.55);
+  color: rgba(247, 243, 242, 0.55);
 }
 
 /* Hero visual */
@@ -268,7 +268,7 @@
   width: 380px;
   height: 380px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(212, 164, 55, 0.14), rgba(250, 243, 230, 0.03));
+  background: radial-gradient(circle, rgba(212, 164, 55, 0.14), rgba(247, 243, 242, 0.03));
   display: flex;
   align-items: center;
   justify-content: center;
@@ -289,7 +289,7 @@
 
 .rw-tag {
   position: absolute;
-  background: rgba(250, 243, 230, 0.96);
+  background: rgba(247, 243, 242, 0.96);
   color: var(--rw-text);
   padding: 13px 20px;
   border-radius: 999px;
@@ -315,7 +315,7 @@
   flex-direction: column;
   align-items: center;
   gap: 10px;
-  color: rgba(250, 243, 230, 0.5);
+  color: rgba(247, 243, 242, 0.5);
   font-size: 0.72rem;
   letter-spacing: 0.22em;
   text-transform: uppercase;
@@ -388,7 +388,7 @@ same marque use same everting
   justify-content: center;
   font-size: 1.45rem;
   flex-shrink: 0;
-  box-shadow: 0 12px 28px rgba(109, 19, 34, 0.35);
+  box-shadow: 0 12px 28px rgba(107, 29, 42, 0.35);
 }
 .rw-shop-label {
   display: block;
@@ -457,7 +457,7 @@ same marque use same everting
 }
 
 /* ===================================================
-   CHAPTER HEADINGS — numbered manifesto
+   CHAPTER HEADINGS Ã¢â‚¬â€ numbered manifesto
 =================================================== */
 .rw-chapter { margin: 84px 0 42px; }
 .rw-chapter-top {
@@ -568,7 +568,7 @@ same marque use same everting
 }
 .rw-video-nav-btn:hover {
   transform: translateY(-2px);
-  box-shadow: 0 16px 28px rgba(109, 19, 34, 0.2);
+  box-shadow: 0 16px 28px rgba(107, 29, 42, 0.2);
 }
 
 .rw-video-main-card {
@@ -581,7 +581,7 @@ same marque use same everting
   justify-content: center;
 }
 .rw-video-thumb-btn {
-  border: 1px solid rgba(109, 19, 34, 0.18);
+  border: 1px solid rgba(107, 29, 42, 0.18);
   background: rgba(255, 250, 241, 0.95);
   color: var(--rw-text);
   padding: 14px 18px;
@@ -617,7 +617,7 @@ same marque use same everting
 .rw-chapter p { color: var(--rw-muted); font-size: 1rem; margin: 0; }
 
 /* ===================================================
-   CATEGORIES — editorial index cards
+   CATEGORIES Ã¢â‚¬â€ editorial index cards
 =================================================== */
 .rw-cats {
   display: grid;
@@ -678,7 +678,7 @@ same marque use same everting
 }
 
 /* ===================================================
-   FOOD GRID — Responsive 4 / 3 / 2 columns
+   FOOD GRID Ã¢â‚¬â€ Responsive 4 / 3 / 2 columns
 =================================================== */
 .rw-foods {
   display: grid;
@@ -730,7 +730,7 @@ same marque use same everting
   align-items: center;
   justify-content: center;
   padding: 12px;
-  box-shadow: inset 0 0 0 1px rgba(109, 19, 34, 0.05);
+  box-shadow: inset 0 0 0 1px rgba(107, 29, 42, 0.05);
 }
 .rw-food-img {
   width: 100%;
@@ -866,7 +866,7 @@ same marque use same everting
 
 
 /* ===================================================
-   STATS BAND — dark strip
+   STATS BAND Ã¢â‚¬â€ dark strip
 =================================================== */
 .rw-stats {
   margin-top: 90px;
@@ -958,7 +958,7 @@ same marque use same everting
 }
 
 .rw-stat span {
-  color: rgba(250, 243, 230, 0.7);
+  color: rgba(247, 243, 242, 0.7);
   font-size: 0.82rem;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -1005,7 +1005,7 @@ same marque use same everting
   align-items: center;
   justify-content: center;
   font-size: 1.7rem;
-  box-shadow: 0 14px 30px rgba(109, 19, 34, 0.3);
+  box-shadow: 0 14px 30px rgba(107, 29, 42, 0.3);
   transition: transform 0.35s var(--rw-ease);
 }
 .rw-why-card:hover .rw-why-icon { transform: rotate(-8deg) scale(1.06); }
@@ -1091,7 +1091,7 @@ same marque use same everting
   font-weight: 700;
 }
 .rw-t-author strong { display: block; font-size: 1rem; }
-.rw-t-author span { font-size: 0.85rem; color: rgba(250, 243, 230, 0.55); }
+.rw-t-author span { font-size: 0.85rem; color: rgba(247, 243, 242, 0.55); }
 
 .rw-t-arrow {
   width: 52px;
@@ -1114,7 +1114,7 @@ same marque use same everting
   color: var(--rw-cream);
   border-color: transparent;
   transform: scale(1.08);
-  box-shadow: 0 8px 20px rgba(109, 19, 34, 0.25);
+  box-shadow: 0 8px 20px rgba(107, 29, 42, 0.25);
 }
 
 .rw-t-arrow-desktop {
@@ -1162,14 +1162,14 @@ same marque use same everting
   height: 10px;
   border-radius: 999px;
   border: none;
-  background: rgba(109, 19, 34, 0.25);
+  background: rgba(107, 29, 42, 0.25);
   cursor: pointer;
   transition: all 0.3s var(--rw-ease);
 }
 .rw-t-dot.active {
   background: var(--rw-maroon);
   width: 28px;
-  box-shadow: 0 2px 8px rgba(109, 19, 34, 0.35);
+  box-shadow: 0 2px 8px rgba(107, 29, 42, 0.35);
 }
 
 /* ===================================================
@@ -1179,7 +1179,7 @@ same marque use same everting
   margin-top: 80px;
   margin-bottom: 70px;
   position: relative;
-  background: linear-gradient(135deg, #3d0711 0%, #6d1322 50%, #8f1d2c 100%);
+  background: linear-gradient(135deg, #3d0711 0%, #6B1D2A 50%, #8f1d2c 100%);
   border-radius: var(--rw-r-lg);
   padding: clamp(34px, 5vw, 56px);
   display: flex;
@@ -1189,14 +1189,14 @@ same marque use same everting
   gap: 24px;
   color: #ffffff;
   overflow: hidden;
-  box-shadow: 0 16px 48px rgba(67, 10, 21, 0.3);
+  box-shadow: 0 16px 48px rgba(78, 18, 29, 0.3);
   border: 1px solid rgba(212, 164, 55, 0.3);
 }
 .rw-cta-glow {
   position: absolute;
   width: 360px;
   height: 360px;
-  background: radial-gradient(circle, rgba(247, 198, 0, 0.35), transparent 70%);
+  background: radial-gradient(circle, rgba(212, 155, 0, 0.35), transparent 70%);
   border-radius: 50%;
   top: -140px;
   right: -80px;
@@ -1363,13 +1363,13 @@ same marque use same everting
 .rw-offer-card {
   flex: 0 0 310px;
   scroll-snap-align: start;
-  background: linear-gradient(135deg, #430a15 0%, #6d1322 100%);
+  background: linear-gradient(135deg, #4E121D 0%, #6B1D2A 100%);
   color: var(--rw-cream);
   border-radius: var(--rw-r-md);
   padding: 20px 24px;
   position: relative;
   overflow: hidden;
-  box-shadow: 0 10px 28px rgba(67, 10, 21, 0.2);
+  box-shadow: 0 10px 28px rgba(78, 18, 29, 0.2);
   border: 1px solid rgba(212, 164, 55, 0.3);
 }
 .rw-offer-badge {
@@ -1393,13 +1393,13 @@ same marque use same everting
 .rw-offer-card p {
   margin: 0 0 14px;
   font-size: 0.85rem;
-  color: rgba(250, 243, 230, 0.8);
+  color: rgba(247, 243, 242, 0.8);
 }
 .rw-offer-code {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: rgba(250, 243, 230, 0.12);
+  background: rgba(247, 243, 242, 0.12);
   border: 1px dashed rgba(212, 164, 55, 0.5);
   padding: 5px 14px;
   border-radius: 8px;
@@ -1415,7 +1415,7 @@ same marque use same everting
   position: sticky;
   top: 80px;
   z-index: 900;
-  background: rgba(250, 243, 230, 0.96);
+  background: rgba(247, 243, 242, 0.96);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   padding: 14px 0;
@@ -1456,7 +1456,7 @@ same marque use same everting
   background: var(--rw-grad-maroon);
   color: var(--rw-cream);
   border-color: transparent;
-  box-shadow: 0 8px 20px rgba(109, 19, 34, 0.3);
+  box-shadow: 0 8px 20px rgba(107, 29, 42, 0.3);
 }
 
 /* ===================================================
@@ -1469,8 +1469,8 @@ same marque use same everting
   left: 0;
   right: 0;
   z-index: 9990;
-  background: #430a15;
-  color: #faf3e6;
+  background: #4E121D;
+  color: #F7F3F2;
   padding: 14px 20px;
   box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.25);
   border-top: 2px solid var(--rw-gold);

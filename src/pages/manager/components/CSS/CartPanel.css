@@ -326,7 +326,7 @@
 .form-row textarea:focus {
   border-color: var(--primary);
   outline: none;
-  box-shadow: 0 0 0 4px rgba(247, 198, 0, 0.15);
+  box-shadow: 0 0 0 4px rgba(212, 155, 0, 0.15);
 }
 
 /* ---- place order button ---- */
@@ -345,11 +345,11 @@
   justify-content: center;
   gap: 12px;
   transition: all 0.25s ease;
-  box-shadow: 0 8px 20px rgba(90, 23, 0, 0.25);
+  box-shadow: 0 8px 20px rgba(34, 26, 27, 0.25);
 }
 .place-order-btn:hover {
   transform: translateY(-3px);
-  box-shadow: 0 14px 32px rgba(90, 23, 0, 0.35);
+  box-shadow: 0 14px 32px rgba(34, 26, 27, 0.35);
 }
 .place-order-btn:active { transform: scale(0.97); }
 .place-order-btn:disabled {
@@ -428,7 +428,7 @@
   height: 56px;
   border: none;
   border-radius: 14px;
-  background: linear-gradient(135deg, #f7c600, #e0ad00);
+  background: linear-gradient(135deg, #6B1D2A, #e0ad00);
   color: var(--secondary);
   font-size: 1.1rem;
   font-weight: 800;
@@ -438,11 +438,11 @@
   justify-content: center;
   gap: 12px;
   transition: all 0.25s ease;
-  box-shadow: 0 8px 20px rgba(247, 198, 0, 0.3);
+  box-shadow: 0 8px 20px rgba(212, 155, 0, 0.3);
 }
 .redo-btn:hover {
   transform: translateY(-3px);
-  box-shadow: 0 14px 32px rgba(247, 198, 0, 0.45);
+  box-shadow: 0 14px 32px rgba(212, 155, 0, 0.45);
 }
 .redo-btn:active {
   transform: scale(0.97);

@@ -1,11 +1,7 @@
 import { useEffect, useRef, useState } from "react";
+import { buildWebSocketUrl } from "../utils/webSocketUrl";
 
 const WALKIN_WS_PATH = "/ws/walkin/updates/";
-
-const buildWebSocketUrl = () => {
-  const protocol = window.location.protocol === "https:" ? "wss" : "ws";
-  return `${protocol}://${window.location.host}${WALKIN_WS_PATH}`;
-};
 
 export default function useWalkInSocket({ onMessage, onOpen, onClose } = {}) {
   const [status, setStatus] = useState("connecting");
@@ -28,7 +24,7 @@ export default function useWalkInSocket({ onMessage, onOpen, onClose } = {}) {
       setStatus("connecting");
 
       try {
-        const socket = new WebSocket(buildWebSocketUrl());
+        const socket = new WebSocket(buildWebSocketUrl(WALKIN_WS_PATH));
 
         socket.onopen = () => {
           socketRef.current = socket;

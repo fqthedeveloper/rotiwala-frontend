@@ -149,7 +149,7 @@
   user-select: none;
 }
 .vsm-variant-option:hover:not(.disabled) {
-  border-color: #d4a437;
+  border-color: #D49B00;
   background: #fdfbf7;
   transform: translateY(-1px);
 }

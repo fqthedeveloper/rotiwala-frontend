@@ -1,7 +1,7 @@
 /* CustomerManagement.css - Responsive, Animated, and Powerful */
 
 :root {
-  --cm-primary: #f59e0b;
+  --cm-primary: #D49B00;
   --cm-primary-hover: #d97706;
   --cm-primary-light: rgba(245, 158, 11, 0.12);
   --cm-bg: #f8fafc;
@@ -11,7 +11,7 @@
   --cm-text-muted: #64748b;
   --cm-success: #10b981;
   --cm-success-light: rgba(16, 185, 129, 0.12);
-  --cm-warning: #f59e0b;
+  --cm-warning: #D49B00;
   --cm-warning-light: rgba(245, 158, 11, 0.12);
   --cm-danger: #ef4444;
   --cm-danger-light: rgba(239, 68, 68, 0.12);
@@ -210,7 +210,7 @@
 }
 
 .cm-btn-primary {
-  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  background: linear-gradient(135deg, #D49B00 0%, #d97706 100%);
   color: #ffffff;
   box-shadow: 0 4px 12px rgba(245, 158, 11, 0.25);
 }
@@ -362,7 +362,7 @@
   width: 46px;
   height: 46px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #f59e0b 0%, #ef4444 100%);
+  background: linear-gradient(135deg, #D49B00 0%, #ef4444 100%);
   color: #ffffff;
   font-weight: 700;
   font-size: 1.1rem;
@@ -630,7 +630,7 @@
   width: 38px;
   height: 38px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #f59e0b 0%, #ef4444 100%);
+  background: linear-gradient(135deg, #D49B00 0%, #ef4444 100%);
   color: #ffffff;
   font-weight: 700;
   font-size: 0.95rem;
@@ -790,7 +790,7 @@
   width: 68px;
   height: 68px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #f59e0b 0%, #ef4444 100%);
+  background: linear-gradient(135deg, #D49B00 0%, #ef4444 100%);
   color: #ffffff;
   font-size: 1.75rem;
   font-weight: 800;

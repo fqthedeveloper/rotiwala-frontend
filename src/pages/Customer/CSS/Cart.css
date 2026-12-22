@@ -1,7 +1,7 @@
 /* frontend/src/pages/Customer/CSS/Cart.css */
 
 /* ============================================
-   CART PAGE — Fully Responsive & No Text Break
+   CART PAGE Ã¢â‚¬â€ Fully Responsive & No Text Break
    ============================================ */
 
 .cart-page {
@@ -79,8 +79,8 @@
 }
 
 .cart-item .qty-btn:hover {
-  background: #f7c600;
-  border-color: #f7c600;
+  background: #6B1D2A;
+  border-color: #6B1D2A;
   color: #5a1700;
 }
 
@@ -164,14 +164,14 @@
   font-weight: 700;
   font-size: 1.1rem;
   border: none;
-  background: linear-gradient(135deg, #f7c600, #ffdb4d);
+  background: linear-gradient(135deg, #6B1D2A, #ffdb4d);
   color: #5a1700;
   transition: 0.3s;
 }
 
 .btn-checkout:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 25px rgba(247, 198, 0, 0.35);
+  box-shadow: 0 10px 25px rgba(212, 155, 0, 0.35);
 }
 
 .btn-continue {
@@ -201,7 +201,7 @@
 }
 
 .empty-state-cart svg {
-  color: #f7c600;
+  color: #6B1D2A;
 }
 
 /* ============================================

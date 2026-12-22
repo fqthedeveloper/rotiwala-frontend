@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo } from "react";
+import { useState, useEffect, useMemo } from "react";
 import { useNavigate } from "react-router-dom";
 import {
   getPreparingStaff,
@@ -23,9 +23,10 @@ import {
   FaStore,
   FaMoneyBillWave,
 } from "react-icons/fa";
+import PreparingStaffKDS from "./PreparingStaffKDS";
 import "./CSS/PreparingStaffManagement.css";
 
-const PreparingStaffManagement = () => {
+const StaffManagementPage = () => {
   const navigate = useNavigate();
   const [staffList, setStaffList] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -612,6 +613,11 @@ const PreparingStaffManagement = () => {
       )}
     </div>
   );
+};
+
+const PreparingStaffManagement = () => {
+  const isPreparingStaff = localStorage.getItem("role") === "preparing_staff";
+  return isPreparingStaff ? <PreparingStaffKDS /> : <StaffManagementPage />;
 };
 
 export default PreparingStaffManagement;

@@ -1,15 +1,15 @@
 .page-shell {
   min-height: 100%;
-  background: linear-gradient(180deg, #faf3e6 0%, #fff8e6 100%);
-  color: #2b1a12;
+  background: linear-gradient(180deg, #F7F3F2 0%, #fff8e6 100%);
+  color: #221A1B;
 }
 
 .hero-section {
   position: relative;
   overflow: hidden;
   padding: 5rem 1rem;
-  background: linear-gradient(135deg, #430a15 0%, #6d1322 45%, #d4a437 100%);
-  color: #fffaf1;
+  background: linear-gradient(135deg, #4E121D 0%, #6B1D2A 45%, #D49B00 100%);
+  color: #FFFFFF;
 }
 
 .hero-section::before,
@@ -38,11 +38,11 @@
 
 .menu-hero {
   position: relative;
-  background: linear-gradient(135deg, #430a15 0%, #6d1322 45%, #d4a437 100%);
+  background: linear-gradient(135deg, #4E121D 0%, #6B1D2A 45%, #D49B00 100%);
   border-radius: 2rem;
   padding: 5.5rem 2rem;
   text-align: center;
-  color: #fffaf1;
+  color: #FFFFFF;
   margin-bottom: 2.5rem;
   overflow: hidden;
   isolation: isolate;
@@ -60,7 +60,7 @@
 .mh-blob-1 {
   width: 320px;
   height: 320px;
-  background: #d4a437;
+  background: #D49B00;
   top: -80px;
   left: -50px;
 }
@@ -68,7 +68,7 @@
 .mh-blob-2 {
   width: 280px;
   height: 280px;
-  background: rgba(109, 19, 34, 0.88);
+  background: rgba(107, 29, 42, 0.88);
   bottom: -80px;
   right: -40px;
   animation-delay: -5s;
@@ -114,7 +114,7 @@
 }
 
 .menu-grad-text {
-  background: linear-gradient(90deg, #d4a437, #fffaf1);
+  background: linear-gradient(90deg, #D49B00, #FFFFFF);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -136,7 +136,7 @@
   align-items: center;
   gap: 0.75rem;
   background: rgba(255, 250, 241, 0.95);
-  color: #2b1a12;
+  color: #221A1B;
   padding: 0.95rem 1.35rem;
   border-radius: 999px;
   font-weight: 800;
@@ -169,8 +169,8 @@
   padding: 0.45rem 0.9rem;
   margin-bottom: 1rem;
   border-radius: 999px;
-  background: rgba(212, 175, 55, 0.18);
-  color: #fffaf1;
+  background: rgba(212, 155, 0, 0.18);
+  color: #FFFFFF;
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -216,7 +216,7 @@
 
 .hero-btn--ghost {
   border-color: rgba(255, 250, 241, 0.9);
-  color: #fffaf1;
+  color: #FFFFFF;
   background: rgba(255, 250, 241, 0.08);
 }
 
@@ -232,8 +232,8 @@
   overflow: hidden;
   border-radius: 1.5rem;
   box-shadow: 0 20px 45px rgba(0, 0, 0, 0.12);
-  background: #fffaf1;
-  border: 1px solid rgba(109, 19, 34, 0.12);
+  background: #FFFFFF;
+  border: 1px solid rgba(107, 29, 42, 0.12);
 }
 
 .about-image-card img {
@@ -297,9 +297,9 @@
   height: 100%;
   padding: 1.5rem;
   border-radius: 1.2rem;
-  background: #fffaf1;
+  background: #FFFFFF;
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.07);
-  border: 1px solid rgba(109, 19, 34, 0.12);
+  border: 1px solid rgba(107, 29, 42, 0.12);
   transition: transform 0.25s ease, box-shadow 0.25s ease;
   animation: fadeSlideUp 0.7s ease both;
 }
@@ -317,7 +317,7 @@
   margin-bottom: 1rem;
   border-radius: 16px;
   background: #fff3d3;
-  color: #6d1322;
+  color: #6B1D2A;
   font-size: 1.5rem;
 }
 
@@ -328,13 +328,13 @@
   gap: 1rem;
   padding: 1.8rem;
   border-radius: 1.5rem;
-  background: #fffaf1;
-  border: 1px solid rgba(109, 19, 34, 0.12);
+  background: #FFFFFF;
+  border: 1px solid rgba(107, 29, 42, 0.12);
   box-shadow: 0 14px 32px rgba(0, 0, 0, 0.08);
 }
 
 .cta-icon {
-  color: #d4a437;
+  color: #D49B00;
   font-size: 1.8rem;
   margin-bottom: 0.75rem;
 }
@@ -353,9 +353,9 @@
 .contact-card {
   padding: 1.5rem;
   border-radius: 1.4rem;
-  background: #fffaf1;
+  background: #FFFFFF;
   box-shadow: 0 16px 38px rgba(0, 0, 0, 0.08);
-  border: 1px solid rgba(109, 19, 34, 0.12);
+  border: 1px solid rgba(107, 29, 42, 0.12);
 }
 
 .contact-list p {
@@ -385,7 +385,7 @@
   display: grid;
   place-items: center;
   border-radius: 50%;
-  color: #6d1322;
+  color: #6B1D2A;
   background: #fff6d9;
   transition: transform 0.25s ease, background 0.25s ease;
 }
@@ -397,13 +397,13 @@
 
 .form-control {
   border-radius: 0.9rem;
-  border: 1px solid rgba(212, 175, 55, 0.24);
+  border: 1px solid rgba(212, 155, 0, 0.24);
   padding: 0.8rem 0.9rem;
 }
 
 .form-control:focus {
-  border-color: #d4a437;
-  box-shadow: 0 0 0 0.2rem rgba(212, 175, 55, 0.24);
+  border-color: #D49B00;
+  box-shadow: 0 0 0 0.2rem rgba(212, 155, 0, 0.24);
 }
 
 .contact-submit {

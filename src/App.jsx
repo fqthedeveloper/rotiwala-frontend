@@ -109,7 +109,7 @@ const getPageTitle = (pathname) => {
     "/manager/staff": "Staff Management - Roti Wala",
     "/manager/staff/salary/add": "Add Staff Salary - Roti Wala",
     "/manager/staff/salary/detail/:staffId": "Staff Salary Detail - Roti Wala",
-    "/manager/preparing-staff": "Kitchen Staff Team - Roti Wala",
+    "/manager/preparing-staff": "Parcels Point KDS",
     "/manager/profile": "Staff Profile & Password - Roti Wala",
     "/admin/testimonials": "Testimonials Management - Roti Wala",
     "/admin/videos": "Video Management - Roti Wala",

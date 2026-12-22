@@ -22,7 +22,7 @@
 .menu-search:focus-within {
   border-color: var(--primary);
   background: #ffffff;
-  box-shadow: 0 0 0 4px rgba(247, 198, 0, 0.15);
+  box-shadow: 0 0 0 4px rgba(212, 155, 0, 0.15);
 }
 .search-icon {
   font-size: 18px;
@@ -86,7 +86,7 @@
 .category-btn.active {
   background: var(--primary);
   color: var(--secondary);
-  box-shadow: 0 8px 20px rgba(247, 198, 0, 0.35);
+  box-shadow: 0 8px 20px rgba(212, 155, 0, 0.35);
   transform: translateY(-2px);
 }
 
@@ -275,7 +275,7 @@
 .add-cart-btn:hover {
   background: #7d2205;
   transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(90, 23, 0, 0.3);
+  box-shadow: 0 6px 16px rgba(34, 26, 27, 0.3);
 }
 .add-cart-btn:active {
   transform: scale(0.95);
@@ -287,7 +287,7 @@
   box-shadow: none;
 }
 .add-cart-btn.adding {
-  background: #f7c600;
+  background: #6B1D2A;
   color: var(--secondary);
 }
 .add-cart-btn .spin {

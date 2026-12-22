@@ -59,9 +59,7 @@ import CancelOnlineOrderModal from "./components/CancelOnlineOrderModal";
 
 import "./CSS/Orders.css";
 import useNewOrderAlert from "../../hooks/useNewOrderAlert";
-
-
-const BaseURL = import.meta.env.VITE_WS_URL;
+import { buildWebSocketUrl } from "../../utils/webSocketUrl";
 
 // ---------- Helpers ----------
 const formatDateTime = (isoString) => {
@@ -832,13 +830,15 @@ export default function Orders() {
 
   const socketRef = useRef(null);
   const reconnectAttempt = useRef(0);
+  const reconnectTimer = useRef(null);
   const debounceTimer = useRef(null);
 
   // ----- Socket connection -----
   const connectSocket = useCallback(() => {
     try {
-      const protocol = window.location.protocol === "https:" ? "wss" : "ws";
-      socketRef.current = new WebSocket(`${protocol}://${BaseURL}/ws/manager/orders/`);
+      socketRef.current = new WebSocket(
+        buildWebSocketUrl("/ws/manager/orders/")
+      );
 
       socketRef.current.onopen = () => {
         setSocketConnected(true);
@@ -850,7 +850,7 @@ export default function Orders() {
         setSocketConnected(false);
         const delay = Math.min(1000 * 2 ** reconnectAttempt.current, 30000);
         reconnectAttempt.current += 1;
-        setTimeout(connectSocket, delay);
+        reconnectTimer.current = setTimeout(connectSocket, delay);
       };
 
       socketRef.current.onerror = () => {
@@ -1195,6 +1195,7 @@ export default function Orders() {
     const interval = setInterval(loadOrders, 30000);
     return () => {
       clearInterval(interval);
+      if (reconnectTimer.current) clearTimeout(reconnectTimer.current);
       if (socketRef.current) socketRef.current.close();
     };
   }, [connectSocket, loadOrders]);

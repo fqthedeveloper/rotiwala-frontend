@@ -1,7 +1,7 @@
 /* Report.css */
 :root {
-  --primary: #f7c600;
-  --primary-dark: #d4a800;
+  --primary: #6B1D2A;
+  --primary-dark: #4E121D;
   --success: #22c55e;
   --danger: #ef4444;
   --gray-50: #f9fafb;
@@ -141,7 +141,7 @@
 .filter-group input:focus {
   outline: none;
   border-color: var(--primary);
-  box-shadow: 0 0 0 3px rgba(247, 198, 0, 0.2);
+  box-shadow: 0 0 0 3px rgba(212, 155, 0, 0.2);
 }
 .export-buttons {
   display: flex;

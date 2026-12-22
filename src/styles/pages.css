@@ -24,7 +24,7 @@
   font-size: 2.5rem;
   font-weight: 700;
   margin-bottom: 30px;
-  color: #2b1a12;
+  color: #221A1B;
 }
 
 @media (max-width: 992px) {
@@ -137,16 +137,16 @@
 /* Hero Section */
 .customer-theme .hero-section,
 .customer-theme .menu-hero {
-  background: linear-gradient(135deg, #430a15 0%, #6d1322 45%, #d4a437 100%);
+  background: linear-gradient(135deg, #4E121D 0%, #6B1D2A 45%, #D49B00 100%);
   padding: 80px 0;
   margin-bottom: 60px;
-  color: #fffaf1;
+  color: #FFFFFF;
   border-radius: 22px;
   overflow: hidden;
 }
 
 .customer-theme .hero-section {
-  box-shadow: 0 30px 80px rgba(67, 10, 21, 0.22);
+  box-shadow: 0 30px 80px rgba(78, 18, 29, 0.22);
 }
 
 @media (max-width: 992px) {
@@ -170,7 +170,7 @@
   font-weight: 800;
   margin-bottom: 20px;
   letter-spacing: -0.03em;
-  color: #fffaf1;
+  color: #FFFFFF;
 }
 
 @media (max-width: 992px) {
@@ -262,7 +262,7 @@
 .content-card h3 {
   font-size: 1.3rem;
   margin-bottom: 12px;
-  color: #2b1a12;
+  color: #221A1B;
 }
 
 @media (max-width: 576px) {
@@ -324,7 +324,7 @@
   font-size: 1.1rem;
   font-weight: 600;
   margin-bottom: 8px;
-  color: #2b1a12;
+  color: #221A1B;
 }
 
 @media (max-width: 576px) {
@@ -337,7 +337,7 @@
 .product-price {
   font-size: 1.5rem;
   font-weight: 700;
-  color: #d4a437;
+  color: #D49B00;
   margin-bottom: 12px;
 }
 
@@ -350,7 +350,7 @@
 
 /* Policy page animation and card styling */
 .policy-page {
-  background: radial-gradient(circle at top left, rgba(247, 198, 0, 0.14), transparent 35%),
+  background: radial-gradient(circle at top left, rgba(212, 155, 0, 0.14), transparent 35%),
     radial-gradient(circle at bottom right, rgba(255, 91, 0, 0.1), transparent 25%),
     #fffaf3;
 }
@@ -382,7 +382,7 @@
   height: 220px;
   top: -60px;
   right: -80px;
-  background: radial-gradient(circle, rgba(247, 198, 0, 0.45), transparent 60%);
+  background: radial-gradient(circle, rgba(212, 155, 0, 0.45), transparent 60%);
   animation: floatPulse 8s ease-in-out infinite;
 }
 
@@ -402,7 +402,7 @@
   padding: 0.8rem 1.4rem;
   margin-bottom: 1.5rem;
   border-radius: 999px;
-  background: rgba(247, 198, 0, 0.15);
+  background: rgba(212, 155, 0, 0.15);
   color: #b76000;
   font-weight: 700;
   letter-spacing: 0.02em;
@@ -521,7 +521,7 @@
   font-weight: 700;
   text-align: center;
   margin-bottom: 30px;
-  color: #2b1a12;
+  color: #221A1B;
 }
 
 @media (max-width: 576px) {
@@ -673,7 +673,7 @@
   font-size: 1.5rem;
   font-weight: 600;
   margin-bottom: 10px;
-  color: #2b1a12;
+  color: #221A1B;
 }
 
 @media (max-width: 576px) {

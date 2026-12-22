@@ -35,8 +35,8 @@
 }
 
 .btn-add-staff {
-  background-color: #f59e0b;
-  border-color: #f59e0b;
+  background-color: #D49B00;
+  border-color: #D49B00;
   color: #111827;
   font-weight: 700;
   padding: 12px 24px;
@@ -151,7 +151,7 @@
 }
 
 .staff-search-box input:focus {
-  border-color: #f59e0b;
+  border-color: #D49B00;
   box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.15);
 }
 
@@ -218,7 +218,7 @@
 .staff-avatar-circle {
   width: 44px;
   height: 44px;
-  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  background: linear-gradient(135deg, #D49B00 0%, #d97706 100%);
   color: #ffffff;
   font-weight: 800;
   font-size: 1.15rem;
@@ -503,7 +503,7 @@
 }
 
 .form-control-custom:focus {
-  border-color: #f59e0b;
+  border-color: #D49B00;
   box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.15);
 }
 

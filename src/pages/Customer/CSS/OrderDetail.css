@@ -1,5 +1,5 @@
 /* ============================================
-   ORDER DETAIL — Fully Responsive
+   ORDER DETAIL â€” Fully Responsive
    ============================================ */
 
 .order-detail-page {
@@ -362,7 +362,7 @@
 }
 
 .token-pill {
-  background: linear-gradient(135deg, #f59e0b, #d97706);
+  background: linear-gradient(135deg, #D49B00, #d97706);
   color: #fff;
   font-size: 0.82rem;
   font-weight: 800;
@@ -630,7 +630,7 @@
 
 .token-pickup-banner {
   background: linear-gradient(135deg, #fffbeb, #fef3c7);
-  border: 2px dashed #f59e0b;
+  border: 2px dashed #D49B00;
   border-radius: 16px;
   padding: 16px 20px;
   display: flex;
