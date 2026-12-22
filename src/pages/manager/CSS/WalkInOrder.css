@@ -782,6 +782,10 @@
 .pp-pos-root .modal-backdrop {
   position: absolute;
   inset: 0;
+  width: auto;
+  height: auto;
+  max-width: none;
+  max-height: none;
   z-index: 60;
   background: rgba(20, 12, 13, 0.48);
   display: flex;
@@ -1376,11 +1380,22 @@
   }
 
   .pp-pos-shell {
-    width: 480px;
-    min-width: 480px;
-    max-width: 480px;
-    flex: 0 0 480px;
+    width: min(960px, calc(100% - 32px));
+    min-width: 0;
+    max-width: 960px;
+    flex: 0 1 960px;
     margin-inline: auto;
+  }
+
+  .pp-pos-root .menu-grid {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  }
+
+  .pp-pos-root .modal-sheet {
+    width: calc(100% - 32px);
+    max-width: 720px;
+    border-radius: 18px;
+    margin-bottom: 16px;
   }
 }
 

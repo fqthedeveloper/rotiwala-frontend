@@ -8,10 +8,39 @@ import axios from "axios";
 
 const normalizeApiBaseUrl = (value = "") => {
   const trimmed = value?.trim();
-  if (!trimmed) return VITE_API_URL;
+  const browserOrigin =
+    typeof window !== "undefined" ? window.location.origin : "";
 
-  const withoutPrefix = trimmed.replace(/^VITE_API_URL=/i, "").trim();
-  return withoutPrefix.replace(/\/+$/, "");
+  if (!trimmed) {
+    return browserOrigin ? `${browserOrigin}/api` : "/api";
+  }
+
+  let normalized = trimmed.replace(/^VITE_API_URL=/i, "").trim();
+
+  if (normalized.startsWith("//")) {
+    normalized = `${window.location.protocol}${normalized}`;
+  } else if (normalized.startsWith("/")) {
+    normalized = `${browserOrigin}${normalized}`;
+  } else if (!/^https?:\/\//i.test(normalized)) {
+    normalized = `${browserOrigin}/${normalized}`;
+  }
+
+  try {
+    const url = new URL(normalized);
+    const browserHost =
+      typeof window !== "undefined" ? window.location.hostname : "";
+    const isLocalApi =
+      url.hostname === "127.0.0.1" ||
+      url.hostname === "localhost";
+
+    if (browserHost && isLocalApi && browserHost !== url.hostname) {
+      url.hostname = browserHost;
+    }
+
+    return url.toString().replace(/\/+$/, "");
+  } catch {
+    return normalized.replace(/\/+$/, "");
+  }
 };
 
 const API_BASE_URL = normalizeApiBaseUrl(

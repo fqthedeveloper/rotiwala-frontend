@@ -28,12 +28,12 @@
 /* Base Container */
 .display-screen-container {
   min-height: 100vh;
+  min-height: 100dvh;
   width: 100%;
-  background-color: var(--ds-bg-main);
-  background-image: 
-    radial-gradient(at 10% 15%, rgba(245, 158, 11, 0.05) 0px, transparent 50%),
-    radial-gradient(at 90% 85%, rgba(16, 185, 129, 0.06) 0px, transparent 50%),
-    radial-gradient(at 50% 50%, rgba(6, 182, 212, 0.04) 0px, transparent 60%);
+  background:
+    radial-gradient(circle at 12% 10%, rgba(212, 155, 0, 0.14), transparent 28%),
+    radial-gradient(circle at 88% 12%, rgba(16, 185, 129, 0.12), transparent 30%),
+    linear-gradient(135deg, #050811 0%, #0a101d 50%, #050811 100%);
   color: var(--ds-text-primary);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   display: flex;
@@ -41,6 +41,19 @@
   position: relative;
   overflow-x: hidden;
   box-sizing: border-box;
+}
+
+.display-screen-container::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.18;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(to bottom, #000 0%, transparent 82%);
 }
 
 /* Flash Screen Overlay for New Ready Orders */
@@ -62,18 +75,22 @@
    Header Section
    ============================================================ */
 .display-header {
-  background: linear-gradient(180deg, #0e1626 0%, #080d19 100%);
-  border-bottom: 2px solid var(--ds-border-color);
-  padding: 16px 28px;
+  background:
+    linear-gradient(90deg, rgba(13, 21, 38, 0.96), rgba(6, 11, 22, 0.96)),
+    linear-gradient(90deg, rgba(212, 155, 0, 0.08), rgba(16, 185, 129, 0.08));
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+  padding: 14px clamp(18px, 2vw, 34px);
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  gap: 16px;
+  gap: 18px;
   position: sticky;
   top: 0;
   z-index: 1000;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  box-shadow: 0 10px 32px rgba(0, 0, 0, 0.45);
 }
 
 .display-brand {
@@ -83,14 +100,15 @@
 }
 
 .brand-logo-icon {
-  font-size: 2.2rem;
-  background: rgba(245, 158, 11, 0.15);
-  border: 1px solid rgba(245, 158, 11, 0.3);
-  padding: 8px 12px;
-  border-radius: 12px;
+  font-size: 2rem;
+  background: linear-gradient(145deg, rgba(212, 155, 0, 0.28), rgba(212, 155, 0, 0.08));
+  border: 1px solid rgba(212, 155, 0, 0.45);
+  padding: 10px 13px;
+  border-radius: 14px;
   display: flex;
   align-items: center;
   justify-content: center;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 8px 24px rgba(212, 155, 0, 0.12);
 }
 
 .brand-title {
@@ -100,6 +118,7 @@
   letter-spacing: -0.02em;
   color: #ffffff;
   line-height: 1.15;
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.5);
 }
 
 .brand-sub {
@@ -158,10 +177,10 @@
 .display-filter-tabs {
   display: flex;
   align-items: center;
-  background: #0d1527;
-  border: 1px solid var(--ds-border-color);
+  background: rgba(2, 6, 23, 0.58);
+  border: 1px solid rgba(148, 163, 184, 0.16);
   padding: 4px;
-  border-radius: 12px;
+  border-radius: 14px;
   gap: 4px;
 }
 
@@ -187,9 +206,9 @@
 }
 
 .filter-tab-btn.active {
-  background: #1e293b;
-  color: #38bdf8;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  background: linear-gradient(135deg, rgba(212, 155, 0, 0.24), rgba(212, 155, 0, 0.1));
+  color: #facc15;
+  box-shadow: inset 0 0 0 1px rgba(212, 155, 0, 0.24), 0 6px 18px rgba(0, 0, 0, 0.24);
 }
 
 .filter-count-badge {
@@ -219,13 +238,13 @@
   font-size: clamp(1.1rem, 1.8vw, 1.5rem);
   font-weight: 800;
   color: #38bdf8;
-  background: #0f172a;
+  background: linear-gradient(135deg, rgba(15, 23, 42, 0.98), rgba(2, 6, 23, 0.98));
   padding: 8px 16px;
   border-radius: 10px;
-  border: 1px solid #1e293b;
+  border: 1px solid rgba(56, 189, 248, 0.24);
   display: flex;
   align-items: center;
-  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.4);
+  box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.55), 0 8px 24px rgba(0, 0, 0, 0.24);
 }
 
 .btn-display-control {
@@ -262,29 +281,30 @@
   flex: 1;
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
-  gap: 20px;
-  padding: 24px;
+  gap: clamp(14px, 1.6vw, 24px);
+  padding: clamp(14px, 2vw, 28px);
   box-sizing: border-box;
 }
 
 .display-column {
-  background: #0c1220;
-  border-radius: 18px;
-  border: 2px solid var(--ds-border-color);
+  min-height: calc(100dvh - 236px);
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.88), rgba(7, 12, 23, 0.96));
+  border-radius: 20px;
+  border: 1px solid var(--ds-border-color);
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.42);
   transition: transform 0.2s ease, border-color 0.2s ease;
 }
 
 .col-preparing {
-  border-color: var(--ds-prep-card-border);
+  border-color: rgba(212, 155, 0, 0.38);
 }
 
 .col-ready {
-  border-color: var(--ds-ready-card-border);
-  box-shadow: 0 0 35px var(--ds-ready-glow);
+  border-color: rgba(16, 185, 129, 0.42);
+  box-shadow: 0 18px 56px rgba(16, 185, 129, 0.14);
 }
 
 .col-out-delivery {
@@ -293,7 +313,7 @@
 
 /* Column Header Banner */
 .column-header-banner {
-  padding: 16px 22px;
+  padding: clamp(14px, 1.6vw, 22px);
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -301,7 +321,7 @@
 }
 
 .prep-header {
-  background: linear-gradient(90deg, rgba(245, 158, 11, 0.22) 0%, rgba(245, 158, 11, 0.04) 100%);
+  background: linear-gradient(90deg, rgba(212, 155, 0, 0.22), rgba(212, 155, 0, 0.04));
   border-bottom-color: rgba(245, 158, 11, 0.35);
 }
 
@@ -316,9 +336,9 @@
 }
 
 .header-icon-wrapper {
-  width: 44px;
-  height: 44px;
-  border-radius: 12px;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -359,6 +379,7 @@
   margin: 0;
   letter-spacing: -0.01em;
   color: #ffffff;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.35);
 }
 
 .column-desc {
@@ -368,14 +389,14 @@
 }
 
 .count-circle {
-  width: 46px;
-  height: 46px;
+  width: 52px;
+  height: 52px;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
   font-weight: 900;
-  font-size: 1.3rem;
+  font-size: 1.45rem;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
 }
 
@@ -404,33 +425,35 @@
    Order Cards Grid & Scroll Area
    ============================================================ */
 .order-cards-scroll-area {
-  padding: 18px;
+  padding: clamp(14px, 1.6vw, 22px);
   flex: 1;
   overflow-y: auto;
-  max-height: calc(100vh - 220px);
+  max-height: calc(100dvh - 250px);
 }
 
 .order-cards-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  gap: 16px;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: clamp(12px, 1.2vw, 18px);
   align-content: start;
 }
 
 /* Individual Order Card */
 .order-card {
-  border-radius: 14px;
-  padding: 18px 20px;
+  min-height: 184px;
+  border-radius: 16px;
+  padding: 20px 22px;
   display: flex;
   flex-direction: column;
   position: relative;
   overflow: hidden;
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.38);
   transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.25s ease;
 }
 
 .order-card:hover {
-  transform: translateY(-4px) scale(1.01);
+  transform: translateY(-5px);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.48);
 }
 
 .animate-card {
@@ -450,8 +473,10 @@
 
 /* Card Themes */
 .prep-order-card {
-  background: linear-gradient(145deg, #131d33 0%, #0f172a 100%);
-  border: 2px solid #334155;
+  background:
+    linear-gradient(145deg, rgba(30, 41, 59, 0.92), rgba(15, 23, 42, 0.96)),
+    radial-gradient(circle at 100% 0%, rgba(212, 155, 0, 0.13), transparent 38%);
+  border: 1px solid rgba(148, 163, 184, 0.24);
 }
 
 .prep-order-card:hover {
@@ -459,8 +484,10 @@
 }
 
 .ready-order-card {
-  background: linear-gradient(145deg, #093322 0%, #052317 100%);
-  border: 2.5px solid #10b981;
+  background:
+    linear-gradient(145deg, rgba(6, 78, 59, 0.78), rgba(2, 44, 34, 0.96)),
+    radial-gradient(circle at 100% 0%, rgba(52, 211, 153, 0.22), transparent 42%);
+  border: 1px solid rgba(52, 211, 153, 0.58);
 }
 
 .glow-ready {
@@ -549,7 +576,7 @@
   letter-spacing: -0.03em;
   line-height: 1;
   text-align: center;
-  margin: 10px 0 14px 0;
+  margin: 16px 0 18px 0;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, monospace;
 }
 
@@ -657,10 +684,10 @@
 
 /* Empty Placeholder Card */
 .empty-order-card {
-  background: #090e1a;
-  border: 2px dashed #1e293b;
+  background: linear-gradient(145deg, rgba(15, 23, 42, 0.72), rgba(7, 12, 23, 0.9));
+  border: 1px dashed rgba(148, 163, 184, 0.26);
   border-radius: 16px;
-  padding: 50px 24px;
+  padding: clamp(42px, 7vh, 72px) 24px;
   text-align: center;
   color: var(--ds-text-muted);
 }
@@ -687,9 +714,9 @@
    Footer Section (Recently Delivered & Handed Over)
    ============================================================ */
 .display-footer {
-  background: #080d19;
-  border-top: 2px solid var(--ds-border-color);
-  padding: 12px 28px;
+  background: rgba(5, 8, 17, 0.94);
+  border-top: 1px solid rgba(148, 163, 184, 0.18);
+  padding: 12px clamp(18px, 2vw, 34px);
   display: flex;
   align-items: center;
   gap: 16px;
@@ -796,7 +823,16 @@
 /* 2. Standard Desktops & Laptops (1024px to 1799px) */
 @media (min-width: 1024px) and (max-width: 1799px) {
   .display-main-grid {
-    grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .display-screen-container .order-cards-grid {
+    grid-template-columns: 1fr;
+  }
+  .display-screen-container .order-card {
+    min-height: 220px;
+  }
+  .display-screen-container .order-id-display {
+    font-size: clamp(3.8rem, 5vw, 5.2rem);
   }
 }
 
@@ -888,5 +924,72 @@
     padding: 10px 14px;
     gap: 8px;
   }
+}
+
+/* ============================================================
+   Route isolation: these selectors override shared .order-card rules
+   from customer/manager pages that are bundled by the application.
+   ============================================================ */
+.display-screen-container .order-card {
+  background: linear-gradient(145deg, rgba(30, 41, 59, 0.96), rgba(15, 23, 42, 0.98)) !important;
+  color: #ffffff !important;
+  border-radius: 16px !important;
+  padding: 20px 22px !important;
+  margin: 0 !important;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.38) !important;
+}
+
+.display-screen-container .order-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 5px;
+  background: #D49B00;
+  box-shadow: 0 0 18px rgba(212, 155, 0, 0.7);
+}
+
+.display-screen-container .ready-order-card::before {
+  background: #10b981;
+  box-shadow: 0 0 18px rgba(16, 185, 129, 0.8);
+}
+
+.display-screen-container .out-order-card::before {
+  background: #06b6d4;
+  box-shadow: 0 0 18px rgba(6, 182, 212, 0.8);
+}
+
+.display-screen-container .prep-order-card {
+  background:
+    linear-gradient(145deg, rgba(30, 41, 59, 0.92), rgba(15, 23, 42, 0.96)),
+    radial-gradient(circle at 100% 0%, rgba(212, 155, 0, 0.13), transparent 38%) !important;
+  border: 1px solid rgba(148, 163, 184, 0.24) !important;
+}
+
+.display-screen-container .ready-order-card {
+  background:
+    linear-gradient(145deg, rgba(6, 78, 59, 0.78), rgba(2, 44, 34, 0.96)),
+    radial-gradient(circle at 100% 0%, rgba(52, 211, 153, 0.22), transparent 42%) !important;
+  border: 1px solid rgba(52, 211, 153, 0.58) !important;
+}
+
+.display-screen-container .out-order-card {
+  background: linear-gradient(145deg, rgba(14, 116, 144, 0.82), rgba(8, 47, 73, 0.96)) !important;
+  border: 1px solid rgba(56, 189, 248, 0.52) !important;
+}
+
+.display-screen-container .order-card-header,
+.display-screen-container .order-card-footer {
+  color: #ffffff !important;
+}
+
+.display-screen-container .order-id-display {
+  color: #ffffff !important;
+}
+
+.display-screen-container .customer-info-line,
+.display-screen-container .customer-name-text {
+  color: #cbd5e1 !important;
 }
 
